@@ -7,7 +7,7 @@
 
 
 ## :speech_balloon: Annoucement
-- [2026.12.18] 🚩 **News:** We have extended EEG-FM-Compass with a systematic evaluation of UBM and REVE, adding their results to our benchmark. See [An Evaluation of the Universal Brain Model on the EEG-FM-Compass Benchmark](https://arxiv.org/abs/2612.20103).
+- [2026.12.18] 🚩 **News:** We have extended EEG-FM-Compass with a systematic evaluationof [UBM](https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf) and [REVE](https://proceedings.neurips.cc/paper_files/paper/2025/hash/20a917f77773ac0fa8bea2bdd6606b66-Abstract-Conference.html), adding their results to our benchmark. See [An Evaluation of the Universal Brain Model on the EEG-FM-Compass Benchmark](https://arxiv.org/abs/2612.20103).
 - [2026.08.04] 🚩 **News:** The manuscript of our benchmark-v3 has been updated in [EEG-FM-Compass: Progress, Benchmarking, and Future Directions for EEG Foundation Models](https://arxiv.org/abs/2601.17883). 
 - [2026.08.03] 🚩 **News:** Our NSR paper is now officially published and available online at [https://doi.org/10.1093/nsr/nwag466](https://doi.org/10.1093/nsr/nwag466).
 - [2026.07.20] 🎉 **Congratulations**🎉: Our benchmark paper has been accepted by **National Science Review (NSR, IF=18.1)**!
