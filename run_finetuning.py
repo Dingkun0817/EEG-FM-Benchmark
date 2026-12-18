@@ -234,7 +234,6 @@ def create_parser():
                         help='Normalization method (e.g., "0.1mv")')
 
     parser.add_argument('--time_length', 
-                        default=5.0, 
                         type=float,
                         help='Time length for preprocessing')
     
@@ -879,6 +878,9 @@ def main():
     eeg_data = copy.deepcopy(eeg_data_original)
 
     # Apply model-specific preprocessing
+    mi_fewshot = args.task_mode == 'Fewshot' and dataset_name in ('BNCI2014001', 'BNCI2014004', 'BNCI2015001')
+    if args.time_length is None:
+        args.time_length = 4.0 if mi_fewshot else 5.0
     if args.use_preprocessing_params:
         preprocessing_kwargs = {
             'target_fs': args.target_fs,
@@ -895,6 +897,8 @@ def main():
         eeg_data = apply_preprocessor(eeg_data, preprocessor, model_name, dataset_name, task_mode=args.task_mode, train_percentage=args.train_percentage)
     else:
         preprocessor = import_preprocessor(model_name, n_workers=args.data_workers)
+        if mi_fewshot:
+            preprocessor.time_length = args.time_length
         eeg_data = apply_preprocessor(eeg_data, preprocessor, model_name, dataset_name, task_mode=args.task_mode, train_percentage=args.train_percentage)
     
     logger.log(f'\n===== Preprocessed dataset info =====')

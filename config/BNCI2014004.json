@@ -40,9 +40,9 @@
       "h_freq": null,
       "notch_freq": null,
       "norm_method": null,
-      "time_length": null,
+      "time_length": 4.0,
       "apply_EA": false,
-      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name BENDR --seeds 0 1 2 --gpuid 7 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 8 --dataloader_workers 0 --data_workers 1 --epochs 30 --dropout_rate 0.8 --label_smoothing 0.0 --class_weights False --optimizer_type adamw --lr 0.0001 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 10 --min_lr 1e-05 --use_weight_decay_schedule False --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 256 --apply_EA False"
+      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name BENDR --seeds 0 1 2 --gpuid 7 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 8 --dataloader_workers 0 --data_workers 1 --epochs 30 --dropout_rate 0.8 --label_smoothing 0.0 --class_weights False --optimizer_type adamw --lr 0.0001 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 10 --min_lr 1e-05 --use_weight_decay_schedule False --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 256 --time_length 4 --apply_EA False"
     },
     "head_only": {
       "dataset": "BNCI2014004",
@@ -84,9 +84,9 @@
       "h_freq": null,
       "notch_freq": null,
       "norm_method": null,
-      "time_length": null,
+      "time_length": 4.0,
       "apply_EA": false,
-      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name BENDR --seeds 0 1 2 --gpuid 2 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy head_only --batch_size 8 --dataloader_workers 0 --data_workers 1 --epochs 30 --dropout_rate 0.8 --label_smoothing 0.0 --optimizer_type adamw --lr 0.0001 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 10 --min_lr 1e-05 --use_weight_decay_schedule False --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 256 --apply_EA False"
+      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name BENDR --seeds 0 1 2 --gpuid 2 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy head_only --batch_size 8 --dataloader_workers 0 --data_workers 1 --epochs 30 --dropout_rate 0.8 --label_smoothing 0.0 --optimizer_type adamw --lr 0.0001 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 10 --min_lr 1e-05 --use_weight_decay_schedule False --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 256 --time_length 4 --apply_EA False"
     }
   },
   "BIOT": {
@@ -130,9 +130,9 @@
       "h_freq": null,
       "notch_freq": null,
       "norm_method": null,
-      "time_length": null,
+      "time_length": 4.0,
       "apply_EA": false,
-      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name BIOT_6D --seeds 0 1 2 --gpuid 7 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 8 --dataloader_workers 0 --data_workers 1 --epochs 30 --dropout_rate 0.5 --label_smoothing 0.0 --class_weights False --optimizer_type adamw --lr 0.005 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 5 --min_lr 1e-05 --use_weight_decay_schedule True --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 200 --apply_EA False"
+      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name BIOT_6D --seeds 0 1 2 --gpuid 7 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 8 --dataloader_workers 0 --data_workers 1 --epochs 30 --dropout_rate 0.5 --label_smoothing 0.0 --class_weights False --optimizer_type adamw --lr 0.005 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 5 --min_lr 1e-05 --use_weight_decay_schedule True --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 200 --time_length 4 --apply_EA False"
     },
     "head_only": {
       "dataset": "BNCI2014004",
@@ -174,9 +174,9 @@
       "h_freq": null,
       "notch_freq": null,
       "norm_method": null,
-      "time_length": null,
+      "time_length": 4.0,
       "apply_EA": false,
-      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name BIOT_6D --seeds 0 1 2 --gpuid 4 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy head_only --batch_size 8 --dataloader_workers 0 --data_workers 1 --epochs 30 --dropout_rate 0.5 --label_smoothing 0.0 --class_weights False --optimizer_type adamw --lr 0.005 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 10 --min_lr 1e-05 --use_weight_decay_schedule True --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 200 --apply_EA False"
+      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name BIOT_6D --seeds 0 1 2 --gpuid 4 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy head_only --batch_size 8 --dataloader_workers 0 --data_workers 1 --epochs 30 --dropout_rate 0.5 --label_smoothing 0.0 --class_weights False --optimizer_type adamw --lr 0.005 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 10 --min_lr 1e-05 --use_weight_decay_schedule True --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 200 --time_length 4 --apply_EA False"
     }
   },
   "CBraMod": {
@@ -220,9 +220,9 @@
       "h_freq": 75.0,
       "notch_freq": 60.0,
       "norm_method": null,
-      "time_length": 5.0,
+      "time_length": 4.0,
       "apply_EA": false,
-      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name CBraMod --seeds 0 1 2 --gpuid 7 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 16 --dataloader_workers 0 --data_workers 1 --epochs 20 --dropout_rate 0.5 --label_smoothing 0.0 --class_weights False --optimizer_type adamw --lr 0.001 --weight_decay 0.01 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 5 --min_lr 1e-06 --use_weight_decay_schedule False --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 200 --l_freq 0.3 --h_freq 75 --notch_freq 60 --time_length 5 --apply_EA False"
+      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name CBraMod --seeds 0 1 2 --gpuid 7 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 16 --dataloader_workers 0 --data_workers 1 --epochs 20 --dropout_rate 0.5 --label_smoothing 0.0 --class_weights False --optimizer_type adamw --lr 0.001 --weight_decay 0.01 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 5 --min_lr 1e-06 --use_weight_decay_schedule False --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 200 --l_freq 0.3 --h_freq 75 --notch_freq 60 --time_length 4 --apply_EA False"
     },
     "head_only": {
       "dataset": "BNCI2014004",
@@ -264,9 +264,9 @@
       "h_freq": 75.0,
       "notch_freq": 60.0,
       "norm_method": null,
-      "time_length": 5.0,
+      "time_length": 4.0,
       "apply_EA": false,
-      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name CBraMod --seeds 0 1 2 --gpuid 4 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy head_only --batch_size 16 --dataloader_workers 0 --data_workers 1 --epochs 20 --dropout_rate 0.5 --label_smoothing 0.0 --class_weights False --optimizer_type adamw --lr 0.001 --weight_decay 0.01 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 5 --min_lr 1e-06 --use_weight_decay_schedule False --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 200 --l_freq 0.3 --h_freq 75 --notch_freq 60 --time_length 5 --apply_EA False"
+      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name CBraMod --seeds 0 1 2 --gpuid 4 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy head_only --batch_size 16 --dataloader_workers 0 --data_workers 1 --epochs 20 --dropout_rate 0.5 --label_smoothing 0.0 --class_weights False --optimizer_type adamw --lr 0.001 --weight_decay 0.01 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 5 --min_lr 1e-06 --use_weight_decay_schedule False --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 200 --l_freq 0.3 --h_freq 75 --notch_freq 60 --time_length 4 --apply_EA False"
     }
   },
   "CNNTransformer": {
@@ -310,9 +310,9 @@
       "h_freq": 32.0,
       "notch_freq": null,
       "norm_method": null,
-      "time_length": null,
+      "time_length": 4.0,
       "apply_EA": false,
-      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name CNNTransformer --seeds 0 1 2 --gpuid 7 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 8 --dataloader_workers 0 --data_workers 1 --epochs 50 --dropout_rate 0.5 --label_smoothing 0.0 --class_weights False --optimizer_type adam --lr 0.002 --weight_decay 0.5 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 10 --min_lr 1e-06 --use_weight_decay_schedule False --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 250 --l_freq 8 --h_freq 32 --apply_EA False"
+      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name CNNTransformer --seeds 0 1 2 --gpuid 7 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 8 --dataloader_workers 0 --data_workers 1 --epochs 50 --dropout_rate 0.5 --label_smoothing 0.0 --class_weights False --optimizer_type adam --lr 0.002 --weight_decay 0.5 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 10 --min_lr 1e-06 --use_weight_decay_schedule False --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 250 --l_freq 8 --h_freq 32 --time_length 4 --apply_EA False"
     }
   },
   "CSP_LDA": {
@@ -356,9 +356,9 @@
       "h_freq": null,
       "notch_freq": null,
       "norm_method": null,
-      "time_length": null,
+      "time_length": 4.0,
       "apply_EA": false,
-      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name CSP_LDA --seeds 0 1 2 --gpuid 5 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 16 --dataloader_workers 0 --data_workers 1 --epochs 20 --dropout_rate 0.5 --label_smoothing 0.0 --class_weights False --optimizer_type adamw --lr 0.001 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 5 --min_lr 1e-05 --use_weight_decay_schedule False --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params False --apply_EA False"
+      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name CSP_LDA --seeds 0 1 2 --gpuid 5 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 16 --dataloader_workers 0 --data_workers 1 --epochs 20 --dropout_rate 0.5 --label_smoothing 0.0 --class_weights False --optimizer_type adamw --lr 0.001 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 5 --min_lr 1e-05 --use_weight_decay_schedule False --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params False --time_length 4 --apply_EA False"
     }
   },
   "Conformer": {
@@ -402,9 +402,9 @@
       "h_freq": 32.0,
       "notch_freq": null,
       "norm_method": null,
-      "time_length": null,
+      "time_length": 4.0,
       "apply_EA": false,
-      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name Conformer --seeds 0 1 2 --gpuid 7 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 16 --dataloader_workers 0 --data_workers 1 --epochs 80 --dropout_rate 0.1 --label_smoothing 0.0 --class_weights False --optimizer_type adam --lr 0.0001 --weight_decay 0.01 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn True --layer_decay 1 --use_lr_scheduler False --warmup_epochs 5 --min_lr 1e-06 --use_weight_decay_schedule False --min_weight_decay 0.01 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 250 --l_freq 8 --h_freq 32 --apply_EA False"
+      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name Conformer --seeds 0 1 2 --gpuid 7 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 16 --dataloader_workers 0 --data_workers 1 --epochs 80 --dropout_rate 0.1 --label_smoothing 0.0 --class_weights False --optimizer_type adam --lr 0.0001 --weight_decay 0.01 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn True --layer_decay 1 --use_lr_scheduler False --warmup_epochs 5 --min_lr 1e-06 --use_weight_decay_schedule False --min_weight_decay 0.01 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 250 --l_freq 8 --h_freq 32 --time_length 4 --apply_EA False"
     }
   },
   "Deformer": {
@@ -448,9 +448,9 @@
       "h_freq": 32.0,
       "notch_freq": null,
       "norm_method": null,
-      "time_length": null,
+      "time_length": 4.0,
       "apply_EA": false,
-      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name Deformer --seeds 0 1 2 --gpuid 6 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 8 --dataloader_workers 0 --data_workers 1 --epochs 50 --dropout_rate 0.3 --label_smoothing 0.0 --class_weights False --optimizer_type adam --lr 0.001 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn True --layer_decay 1 --use_lr_scheduler True --warmup_epochs 5 --min_lr 1e-05 --use_weight_decay_schedule False --min_weight_decay 0.01 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 250 --l_freq 8 --h_freq 32 --apply_EA False"
+      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name Deformer --seeds 0 1 2 --gpuid 6 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 8 --dataloader_workers 0 --data_workers 1 --epochs 50 --dropout_rate 0.3 --label_smoothing 0.0 --class_weights False --optimizer_type adam --lr 0.001 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn True --layer_decay 1 --use_lr_scheduler True --warmup_epochs 5 --min_lr 1e-05 --use_weight_decay_schedule False --min_weight_decay 0.01 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 250 --l_freq 8 --h_freq 32 --time_length 4 --apply_EA False"
     }
   },
   "EEGNet": {
@@ -678,9 +678,9 @@
       "h_freq": 32.0,
       "notch_freq": null,
       "norm_method": null,
-      "time_length": null,
+      "time_length": 4.0,
       "apply_EA": false,
-      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name LMDA --seeds 0 1 2 --gpuid 5 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 16 --dataloader_workers 0 --data_workers 1 --epochs 80 --dropout_rate 0.1 --label_smoothing 0.0 --class_weights False --optimizer_type adam --lr 0.001 --weight_decay 0.01 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn True --layer_decay 1 --use_lr_scheduler True --warmup_epochs 5 --min_lr 1e-06 --use_weight_decay_schedule False --min_weight_decay 0.01 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 250 --l_freq 8 --h_freq 32 --apply_EA False"
+      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name LMDA --seeds 0 1 2 --gpuid 5 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 16 --dataloader_workers 0 --data_workers 1 --epochs 80 --dropout_rate 0.1 --label_smoothing 0.0 --class_weights False --optimizer_type adam --lr 0.001 --weight_decay 0.01 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn True --layer_decay 1 --use_lr_scheduler True --warmup_epochs 5 --min_lr 1e-06 --use_weight_decay_schedule False --min_weight_decay 0.01 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 250 --l_freq 8 --h_freq 32 --time_length 4 --apply_EA False"
     }
   },
   "LaBraM": {
@@ -952,9 +952,9 @@
       "h_freq": null,
       "notch_freq": null,
       "norm_method": null,
-      "time_length": null,
+      "time_length": 4.0,
       "apply_EA": false,
-      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name ShallowConv --seeds 0 1 2 --gpuid 5 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 8 --dataloader_workers 0 --data_workers 1 --epochs 100 --dropout_rate 0.1 --label_smoothing 0.0 --class_weights False --optimizer_type adam --lr 0.0001 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn True --layer_decay 1 --use_lr_scheduler True --warmup_epochs 5 --min_lr 1e-06 --use_weight_decay_schedule False --min_weight_decay 0.01 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params False --apply_EA False"
+      "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name ShallowConv --seeds 0 1 2 --gpuid 5 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy full --batch_size 8 --dataloader_workers 0 --data_workers 1 --epochs 100 --dropout_rate 0.1 --label_smoothing 0.0 --class_weights False --optimizer_type adam --lr 0.0001 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn True --layer_decay 1 --use_lr_scheduler True --warmup_epochs 5 --min_lr 1e-06 --use_weight_decay_schedule False --min_weight_decay 0.01 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params False --time_length 4 --apply_EA False"
     }
   },
   "SingLEM": {
@@ -1269,9 +1269,9 @@
         "h_freq": 96.0,
         "notch_freq": 60.0,
         "norm_method": "car",
-        "time_length": null,
+        "time_length": 4.0,
         "apply_EA": false,
-        "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name BrainOmni_Tiny --seeds 0 1 2 --gpuid 1 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy head_only --batch_size 16 --dataloader_workers 0 --data_workers 8 --epochs 20 --dropout_rate 0.5 --label_smoothing 0.0 --class_weights False --optimizer_type adam --lr 0.0001 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 0 --min_lr 1e-05 --use_weight_decay_schedule False --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 256 --l_freq 0.1 --h_freq 96 --notch_freq 60 --norm_method car --apply_EA False"
+        "reproduce_command": "python run_finetuning.py --dataset BNCI2014004 --model_name BrainOmni_Tiny --seeds 0 1 2 --gpuid 1 --task_mode Fewshot --train_percentage 0.3 --finetune_strategy head_only --batch_size 16 --dataloader_workers 0 --data_workers 8 --epochs 20 --dropout_rate 0.5 --label_smoothing 0.0 --class_weights False --optimizer_type adam --lr 0.0001 --weight_decay 0.1 --opt_eps 1e-08 --momentum 0.9 --filter_bias_and_bn False --layer_decay 1 --use_lr_scheduler True --warmup_epochs 0 --min_lr 1e-05 --use_weight_decay_schedule False --min_weight_decay 0.0001 --use_grad_clipping False --clip_grad_norm 1 --use_preprocessing_params True --target_fs 256 --l_freq 0.1 --h_freq 96 --notch_freq 60 --norm_method car --time_length 4 --apply_EA False"
       }
     },
     "Cross": {

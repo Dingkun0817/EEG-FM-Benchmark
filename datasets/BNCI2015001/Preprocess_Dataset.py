@@ -25,8 +25,7 @@ def download_data_BNCI2015001():
     data, labels_string, metadata = alldata
     sessions = metadata["session"].values
     
-    # Keep only session '0train' data
-    train_mask = sessions == '0train' 
+    train_mask = sessions == '0A'
     data = data[train_mask, :, :]
     labels_string = labels_string[train_mask]
     metadata = metadata[train_mask]
