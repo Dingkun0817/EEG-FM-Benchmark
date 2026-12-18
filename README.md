@@ -86,12 +86,6 @@ python run_finetuning.py \
   --norm_method car
 ```
 
-**Motor imagery (MI) few-shot protocol**
-
-For BNCI2014001, BNCI2014004 and BNCI2015001, use the first 4 seconds of each trial (Supplementary Table 12). Some models require whole-second inputs. In `Fewshot` mode these datasets default to `--time_length 4` even with `--use_preprocessing_params False`, which keeps the model's other preprocessing defaults. An explicit `--time_length` overrides this window.
-
-BNCI2015001 uses the first MOABB session (`0A`). If you cached data with the old `0train` filter, back up `datasets/data/BNCI2015001.pkl` and run `python datasets/BNCI2015001/Preprocess_Dataset.py` to regenerate it. The training script reuses existing pickle files.
-
 **Few-shot for foundation models, full fine-tuning (CBraMod on BNCI2014001)**
 
 ```bash

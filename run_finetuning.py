@@ -233,9 +233,9 @@ def create_parser():
                         type=str,
                         help='Normalization method (e.g., "0.1mv")')
 
-    parser.add_argument('--time_length',
+    parser.add_argument('--time_length', 
                         type=float,
-                        help='Trial length in seconds (default: 4 for MI Fewshot, 5 for other CLI preprocessing)')
+                        help='Time length for preprocessing')
     
     parser.add_argument('--apply_EA', 
                         default=False, 
@@ -243,27 +243,6 @@ def create_parser():
                         help='Whether to apply EA (Event-related Augmentation) during preprocessing')
     
     return parser
-
-
-def build_preprocessing_kwargs(args):
-    """Apply the MI few-shot window independently of model-specific filter defaults."""
-    mi_fewshot = args.task_mode == 'Fewshot' and args.dataset in (
-        'BNCI2014001', 'BNCI2014004', 'BNCI2015001',
-    )
-    kwargs = {'n_workers': args.data_workers}
-    if args.use_preprocessing_params:
-        kwargs.update(
-            target_fs=args.target_fs,
-            l_freq=args.l_freq,
-            h_freq=args.h_freq,
-            notch_freq=args.notch_freq,
-            normalize_method=args.norm_method,
-            apply_EA=args.apply_EA,
-        )
-    if mi_fewshot or args.use_preprocessing_params:
-        default_length = 4.0 if mi_fewshot else 5.0
-        kwargs['time_length'] = args.time_length if args.time_length is not None else default_length
-    return kwargs
 
 
 def is_traditional_model(model_name):
@@ -899,11 +878,28 @@ def main():
     eeg_data = copy.deepcopy(eeg_data_original)
 
     # Apply model-specific preprocessing
-    preprocessing_kwargs = build_preprocessing_kwargs(args)
-    logger.log(f'Preprocessing overrides: {preprocessing_kwargs}')
-    preprocessor = import_preprocessor(model_name, **preprocessing_kwargs)
-    eeg_data = apply_preprocessor(eeg_data, preprocessor, model_name, dataset_name,
-                                  task_mode=args.task_mode, train_percentage=args.train_percentage)
+    mi_fewshot = args.task_mode == 'Fewshot' and dataset_name in ('BNCI2014001', 'BNCI2014004', 'BNCI2015001')
+    if args.time_length is None:
+        args.time_length = 4.0 if mi_fewshot else 5.0
+    if args.use_preprocessing_params:
+        preprocessing_kwargs = {
+            'target_fs': args.target_fs,
+            'l_freq': args.l_freq,
+            'h_freq': args.h_freq,
+            'notch_freq': args.notch_freq,
+            'normalize_method': args.norm_method,
+            'apply_EA': args.apply_EA,
+            'time_length': args.time_length,
+            'n_workers': args.data_workers
+        }
+        logger.log(f'Using preprocessing parameters from parser: {preprocessing_kwargs}')
+        preprocessor = import_preprocessor(model_name, **preprocessing_kwargs)
+        eeg_data = apply_preprocessor(eeg_data, preprocessor, model_name, dataset_name, task_mode=args.task_mode, train_percentage=args.train_percentage)
+    else:
+        preprocessor = import_preprocessor(model_name, n_workers=args.data_workers)
+        if mi_fewshot:
+            preprocessor.time_length = args.time_length
+        eeg_data = apply_preprocessor(eeg_data, preprocessor, model_name, dataset_name, task_mode=args.task_mode, train_percentage=args.train_percentage)
     
     logger.log(f'\n===== Preprocessed dataset info =====')
     log_dataset_info(logger, eeg_data, dataset_name, task_type, is_binary, split_method)

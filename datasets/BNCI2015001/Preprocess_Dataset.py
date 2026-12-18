@@ -25,7 +25,6 @@ def download_data_BNCI2015001():
     data, labels_string, metadata = alldata
     sessions = metadata["session"].values
     
-    # Keep the first MOABB session for BNCI2015_001.
     train_mask = sessions == '0A'
     data = data[train_mask, :, :]
     labels_string = labels_string[train_mask]
